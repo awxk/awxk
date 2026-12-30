@@ -1,36 +1,59 @@
-![A hillside studio above a mountain lake at dusk](assets/ridgeline.svg)
-
 # Nick D.
 
-**Software development · Automation · Systems investigation**
+**Software engineering · Computer graphics · Automation · Reverse engineering**
 
-I’m the founder and lead developer of **[MountYield](https://www.mountyield.com/)**, a web and [Android](https://play.google.com/store/apps/details?id=com.mountyield.app) application for reseller inventory, sales, profitability, and analytics.
+I build software that solves real problems, from web and mobile applications to game engines, rendering systems, and automated workflows. I value measurable results, reproducible engineering, and a willingness to investigate how systems actually work.
 
-I work across application development, API integration, technical troubleshooting, and reverse engineering. I’m open to remote IT support, freelance programming, and cybersecurity opportunities.
+## Featured research
 
-## Selected work
+### [Square Water](https://github.com/awxk/square-water)
 
-**Application development & eBay API integration**  
-MountYield brings inventory management, sales imports, ROI calculations, and reporting into one application. My work on orders includes pagination, data reconciliation, and regression testing. [Explore a practical import-validation example →](notes/order-imports.md)
+**Calibrating Native Roblox Terrain for Editable Block Grids** | Independent technical report SW-01 | December 2026
 
-**Windows support & automation**  
-I automate repetitive workflows and investigate application and device failures. My field experience includes instrument calibration, equipment repair, and validation of technical data. [Read a Windows smart-card troubleshooting sample →](notes/windows-support.md)
+Square Water explores how to make native Roblox terrain water conform more closely to an editable block grid without sacrificing its waves and reflections. The project includes a mathematical model, calibrated voxel sampling, a standalone Luau implementation, and a complete reproducible experimental archive.
 
-**Game systems & performance engineering**  
-I lead development of an unannounced Roblox game built in Luau, with an emphasis on grid-based building, asset pipelines, procedural graphics, and performance validation. [Explore a building-system test plan →](notes/grid-placement.md)
+| Research at a glance | Verified result |
+| --- | ---: |
+| Technical report | 32 pages |
+| Primary experimental queries | 14,857,728 |
+| Stacked layouts tested | 256 |
+| Calibrated axial agreement at 0.1 stud tolerance | 95.81% |
+| Reproduced results tables | 24 |
+| Automated checks | 16 passed |
+
+[Read the paper](https://github.com/awxk/square-water/blob/main/paper/Square-Water.pdf) · [Source code](https://github.com/awxk/square-water/blob/main/src/SquareWater.luau) · [Studio demonstration](https://github.com/awxk/square-water/blob/main/SquareWater.rbxlx) · [Reproduce the experiments](https://github.com/awxk/square-water/blob/main/REPRODUCE.md)
+
+The report documents failed approaches, residual corner inaccuracies, and rendering costs alongside the results. The software is MIT-licensed; the original report and research data are released under CC BY 4.0.
+
+## What I build
+
+- **[MountYield](https://www.mountyield.com/)**: Founder and lead developer of a web and [Android](https://play.google.com/store/apps/details?id=com.mountyield.app) application for reseller inventory, sales, profitability and analytics. Work includes eBay API integration, order reconciliation, regression testing and database design.
+- **Game systems and graphics**: Editable worlds, procedural geometry and textures, signed distance fields, physics and interaction systems, asset pipelines, and rendering performance.
+- **Systems and automation**: Application tracing, protocol and binary analysis, workflow automation, technical troubleshooting, and repeatable test environments.
 
 ## Technical toolkit
 
-| Area | Tools & technologies |
+| Domain | Technologies and methods |
 | --- | --- |
-| Web & mobile | TypeScript, JavaScript, React, Vite, Capacitor |
-| Data & integrations | Python, SQL, Supabase, REST, GraphQL |
-| Automation & testing | Playwright, Selenium, Vitest, Git |
-| Systems investigation | Application tracing, API and protocol analysis, reverse engineering |
-| Game development | Luau, Roblox Studio, procedural asset workflows |
+| Languages | Python, Luau, TypeScript, JavaScript, SQL, PowerShell, Bash |
+| Web & mobile | React, Vite, Capacitor, HTML, CSS, REST APIs, GraphQL |
+| Data & backend | PostgreSQL, Supabase, data reconciliation, API pagination, authentication flows |
+| Graphics & games | Roblox Studio, Rojo, procedural mesh generation, SDFs, voxel grids, PBR materials, camera projection, GPU/CPU profiling |
+| Research & numerical computing | NumPy, Matplotlib, LaTeX, Tectonic, ray-based measurements, error analysis, reproducibility |
+| Automation & quality | Git, GitHub, Playwright, Selenium, Vitest, Python unit testing, regression tests, checksum validation |
+| Systems & security | Windows troubleshooting, binary and protocol analysis, reverse engineering, API inspection, authorization and access-control design |
+| AI-assisted engineering | OpenAI Codex, GPT-6.3 Astra (Persistent reasoning), ChatGPT, agent coordination and iterative code review |
 
-## How I work
+## AI-assisted development
 
-I like understanding the systems behind the interface: tracing application behavior, inspecting requests and responses, identifying failure modes, and turning the findings into useful integrations and tools. I set technical requirements and review results, with AI coding agents assisting in research, implementation, debugging, and testing.
+I deliberately embrace AI as part of my engineering workflow, especially OpenAI Codex with GPT-6.3 Astra (Persistent reasoning), and ChatGPT for research, planning, and review. I define the problem, set technical and visual requirements, direct experiments, evaluate tradeoffs, and review the results; AI agents contribute to implementation, debugging, documentation, and testing. Transparency about those contributions matters to me.
 
-**Background:** A.A. in Computer Science · Microsoft Office Specialist (Excel, Word, PowerPoint)
+My goal is to produce software that is useful, explainable, and demonstrably correct, regardless of which tools help build it.
+
+## Background
+
+- A.A. in Computer Science
+- A.A.S. in Intelligence Operations
+- Microsoft Office Specialist: Excel, Word, PowerPoint
+
+Open to remote IT support, software development, freelance programming, and cybersecurity opportunities.
