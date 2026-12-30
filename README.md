@@ -2,7 +2,7 @@
 
 **Software engineering · Computer graphics · Automation · Reverse engineering**
 
-I build software that solves real problems, from web and mobile applications to game engines, rendering systems, and automated workflows. I value measurable results, reproducible engineering, and a willingness to investigate how systems actually work.
+I build software that solves real problems, from web and mobile applications to game systems, rendering techniques, and automated workflows. I value measurable results, reproducible engineering, and a willingness to investigate how systems actually work.
 
 ## Featured research
 
